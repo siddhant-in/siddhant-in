@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<a href="https://linkedin.com/in/siddhant-jagtap-15aa60381">
+<a href="https://linkedin.com/in/siddhant-in23">
 <img src="https://img.shields.io/badge/LinkedIn-12233d?style=for-the-badge&logo=linkedin&logoColor=70a5fd" alt="LinkedIn"/>
 </a>
 <a href="https://github.com/siddhant-in">
@@ -227,7 +227,7 @@ and connecting with developers who enjoy solving real-world engineering problems
 
 <br/>
 
-<a href="https://linkedin.com/in/siddhant-jagtap-15aa60381">
+<a href="https://linkedin.com/in/siddhant-in23">
 <img src="https://img.shields.io/badge/Let's%20Connect-70a5fd?style=for-the-badge&logo=linkedin&logoColor=0d1117" alt="Connect on LinkedIn"/>
 </a>
 
