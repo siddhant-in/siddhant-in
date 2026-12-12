@@ -30,7 +30,7 @@ public class SiddhantJagtap {
     private final String role = "Java Software Developer";
 
     private final String[] technologies = {
-        "Java", "Spring Boot", "REST APIs",
+        "Java", "Spring Boot", "REST APIs", "Hibernate"
         "React.js", "MySQL", "Git"
     };
 
@@ -72,7 +72,7 @@ public class SiddhantJagtap {
 <tr>
 <td align="left"><b>Backend</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" alt="Backend"/>
+<img src="https://skillicons.dev/icons?i=spring,hibernate,nodejs,express&theme=dark" alt="Backend"/>
 </td>
 </tr>
 
@@ -115,7 +115,7 @@ public class SiddhantJagtap {
 
 | Area | Focus |
 | :--- | :--- |
-| **Backend Development** | Java, Spring Boot, Spring MVC, Spring Data JPA |
+| **Backend Development** | Java, Spring Boot, Spring MVC, Spring Data JPA, Hibernate |
 | **API Development** | REST APIs, validation, exception handling, authentication |
 | **Database** | MySQL, SQL, relational database design |
 | **Frontend** | React.js, JavaScript, HTML, CSS |
